@@ -1,10 +1,12 @@
+The Duo input files for this example can be found in [Duo Tutorial](https://github.com/Trovemaster/Duo/tree/MOLPRO/examples/tutorial)
+
 See [The ab initio ground-state potential energy function of beryllium monohydride, BeH by Jacek Koput, JCP  135, 244308 (2011)](http://dx.doi.org/10.1063/1.3671610)
 
 The ground electronic state of BeH is a doublet (2Sigma+), see [https://www.ucl.ac.uk/~ucapsy0/diatomics.html](https://www.ucl.ac.uk/~ucapsy0/diatomics.html).
 
 # Energy calculations
 
-In order to solve the nuclear motion Schroediner equation to compute ro-vibronic spectra of BeH with Duo we need to prepare an input file using the following structure: 
+In order to solve the nuclear motion Schroediner equation to compute ro-vibronic spectra of BeH with Duo we need to prepare an input file using the following structure (BeH_Koput_01.inp): 
      
      atoms Be H
      (Total number of states taken into account)
@@ -86,7 +88,7 @@ In order to solve the nuclear motion Schroediner equation to compute ro-vibronic
     
 where we use the potential energy curve (PEC) defined in Table III of Koput (2011) in a grid form. 
 
-An alternative definition is an analytical PEC, see e.g. [ExoMol-SiO](http://dx.doi.org/10.1093/mnras/stt1105) (All ExoMol papers can be download from [https://www.ucl.ac.uk/~ucapsy0/publications.html](https://www.ucl.ac.uk/~ucapsy0/publications.html))
+An alternative definition is an analytical PEC, see e.g. [ExoMol-SiO](http://dx.doi.org/10.1093/mnras/stt1105) (All ExoMol papers can be download from [https://www.ucl.ac.uk/~ucapsy0/publications.html](https://www.ucl.ac.uk/~ucapsy0/publications.html)), BeH_Koput_02.inp
      
       
 
@@ -112,7 +114,7 @@ An alternative definition is an analytical PEC, see e.g. [ExoMol-SiO](http://dx.
 
 # Refinement
 
-This PEC can be refined by fitting to experimental energies using the following input structure: 
+This PEC can be refined by fitting to experimental energies using the following input structure (BeH_Koput_03.inp): 
 
 
 
@@ -221,7 +223,7 @@ The ab initio potential energy curve can be kept to control the shape of the ref
 
 # Intensities 
 
-For intensity calculations one needs an electric dipole moment curve (taken from http://exomol.com/db/BeH/9Be-1H/Yadin/9Be-1H__Yadin__LEVEL8.0.inp) and an Intensity section: 
+For intensity calculations one needs an electric dipole moment curve (taken from http://exomol.com/db/BeH/9Be-1H/Yadin/9Be-1H__Yadin__LEVEL8.0.inp) and an Intensity section (BeH_Koput_04.inp): 
 
     
     dipole  1 1
