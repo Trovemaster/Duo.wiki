@@ -20,8 +20,8 @@ Navigate to the folder with the input_file and execute from the command line:
      ./duo_linux_64.exe < input_file  > output_file
      
 
-
-
 ## On Mac 
 
-- There is older Mac versio .
+- There is an old Mac version at github.
+
+Many working Duo examples can be found at [exomol.com](http://exomol.com/data/molecules/) as spectroscopic model files, see e.g. [AlH](http://exomol.com/models/AlH/27Al-1H/AlHambra/)
