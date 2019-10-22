@@ -3,4 +3,5 @@ Welcome to the Duo wiki!
 ## [How to run Duo](https://github.com/Trovemaster/Duo/wiki/How-to-run-Duo)
 ## [Example 1: BeH](https://github.com/Trovemaster/Duo/wiki/Example-1:-BeH)
 ## [Task 1: NH and AlH](https://github.com/Trovemaster/Duo/wiki/Example-2:-NH-and-AlH)
+## [Example: CaH](https://github.com/Trovemaster/Duo/wiki/CaH:-Duo-calculations)
 ## [Task 2: SrH](https://github.com/Trovemaster/Duo/wiki/Example:-SrH)
