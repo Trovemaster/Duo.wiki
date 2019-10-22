@@ -1,6 +1,8 @@
 ## Energy calculation 
 
 #### Defining the molecule 
+(see CaH_fit_06.inp in the tutorial directory). 
+
     
     atoms Ca H 
     
