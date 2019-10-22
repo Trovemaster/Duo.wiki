@@ -10,6 +10,13 @@ To run from a window, edit and click on run_duo.bat. Form CMD, navigate to the f
      
      duo_win.exe < input_file  > output_file
      
+A Windows (DOS) batch file has the following format:
+
+    
+    REM example of a Windows batch file
+    duo_win.exe < BeH_Koput_01.inp > BeH_Koput_01.inp
+         
+
 
 
 ## Linux
@@ -19,13 +26,6 @@ To run from a window, edit and click on run_duo.bat. Form CMD, navigate to the f
 Navigate to the folder with the input_file and execute from the command line: 
      
      ./duo_linux_64.exe < input_file  > output_file
-
-A Windows (DOS) batch file has the following format:
-
-   
-   REM example of a Windows batch file
-   duo_win.exe < BeH_Koput_01.inp > BeH_Koput_01.inp
-        
 
 
 ## On Mac 
