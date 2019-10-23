@@ -5,4 +5,5 @@ Welcome to the Duo wiki!
 ## [Task 1: NH and AlH](https://github.com/Trovemaster/Duo/wiki/Example-2:-NH-and-AlH)
 ## [Example: CaH](https://github.com/Trovemaster/Duo/wiki/CaH:-Duo-calculations)
 ## [Task 2: Line list for CaH](https://github.com/Trovemaster/Duo/wiki/CaH:-Intensity-calculations)
+## [Task 3: Line list for MgH](https://github.com/Trovemaster/Duo/wiki/MgH-line-list)
 ## [Task 3: SrH](https://github.com/Trovemaster/Duo/wiki/Example:-SrH)
