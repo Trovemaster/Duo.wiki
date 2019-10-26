@@ -88,7 +88,7 @@ In order to solve the nuclear motion Schroediner equation to compute ro-vibronic
     
 where we use the potential energy curve (PEC) defined in Table III of Koput (2011) in a grid form. 
 
-An alternative definition is an analytical PEC, see e.g. [ExoMol-BeH](http://dx.doi.org/10.1093/mnras/stt1105) (All ExoMol papers can be download from [https://www.ucl.ac.uk/~ucapsy0/publications.html](https://www.ucl.ac.uk/~ucapsy0/publications.html)), BeH_Koput_02.inp
+An alternative definition is an analytical PEC, see e.g. [ExoMol-SiO](http://dx.doi.org/10.1093/mnras/stt1105) (All ExoMol papers can be download from [https://www.ucl.ac.uk/~ucapsy0/publications.html](https://www.ucl.ac.uk/~ucapsy0/publications.html)), BeH_Koput_02.inp
      
       
 
