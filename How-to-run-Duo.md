@@ -1,5 +1,5 @@
 The Duo examples can be obtained from github here 
-git clone https://github.com/Trovemaster/Duo/tree/master/executables/examples
+git clone https://github.com/Trovemaster/Duo/tree/master/examples
 
 ## Windows 
 - On Windows, download the Exocross executable  [duo_win.exe](https://github.com/Trovemaster/Duo/tree/master/executables/duo_win.exe) and the batch file 
