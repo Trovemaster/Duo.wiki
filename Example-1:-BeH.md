@@ -98,7 +98,7 @@ An alternative definition is an analytical PEC, see e.g. [ExoMol-SiO](http://dx.
      lambda 0
      symmetry +
      mult   2
-     type grid
+     type ЕМО
      values   
      V0             0.00
      RE             1.342394
