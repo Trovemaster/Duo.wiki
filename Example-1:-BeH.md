@@ -10,7 +10,7 @@ In order to solve the nuclear motion Schroediner equation to compute ro-vibronic
      
      atoms Be H
      (Total number of states taken into account)
-     nstates 16
+     nstates 1
      
      (Total angular momentum quantum  - a value or an interval)
      jrot 0.5 - 2.5 
