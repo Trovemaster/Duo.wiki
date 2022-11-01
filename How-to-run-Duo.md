@@ -30,6 +30,6 @@ Navigate to the folder with the input_file and execute from the command line:
 
 ## On Mac 
 
-- There is an old Mac version at github.
+- Try the Mac version [duo_mac.exe](https://github.com/Trovemaster/Duo/blob/master/executables/duo_mac.exe) at github.
 
 Many working Duo examples can be found at [exomol.com](http://exomol.com/data/molecules/) as spectroscopic model files, see e.g. [AlH](http://exomol.com/models/AlH/27Al-1H/AlHambra/)
