@@ -292,7 +292,6 @@ For intensity calculations one needs an electric dipole moment curve (taken from
      thresh_line   1e-30
      temperature   300.0
      nspin         1.5  0.5 (see Wikipedia isotope Be)
-     selection (rules) 1 1
      linelist   BeH
      J,  0.5, 10.5
      freq-window   0.0,  7000.0
